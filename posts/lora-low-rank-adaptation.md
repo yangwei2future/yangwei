@@ -28,7 +28,7 @@ $$
 
 本文采用输入右乘权重的记法。PyTorch 的 `Linear.weight` 按 `[out_features, in_features]` 保存，方向与这里的数学记法互为转置。
 
-![原始分支冻结，LoRA 分支先降维再升维](assets/lora/lora-branch.png)
+![原始分支冻结，LoRA 分支先降维再升维](assets/lora/lora-branch-wide.png)
 
 两路输出做 **Add，不是 Concat**。原分支仍参与前向计算；A、B 之间不放非线性激活，因此训练后可以把增量合并进原权重。对于熟悉目标检测的读者，可以类比为给一个 `1×1 Conv` 增加并行的线性瓶颈分支。
 

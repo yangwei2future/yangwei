@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="510" viewBox="0 0 1400 510"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8Z" fill="#6c7e91"/></marker></defs><rect width="1400" height="510" rx="20" fill="#f6f8fb"/><style>text{font-family:'PingFang SC',Arial,sans-serif;fill:#23354a}.h{font-size:29px;font-weight:600}.t{font-size:26px}.small{font-size:23px;fill:#63768a}</style>
+<text x="38" y="48" class="h" text-anchor="start">LoRA：冻结原权重，只训练低秩增量</text>
+<text x="38" y="84" class="small" text-anchor="start">以 768 → 768 的线性层、rank = 8 为例</text>
+<rect x="30" y="215" width="170" height="90" rx="14" fill="#edf1f7" stroke="#c5d1e0" stroke-width="1.7"/>
+<text x="115.0" y="252" class="h" text-anchor="middle">输入 X</text>
+<text x="115.0" y="287" class="small" text-anchor="middle">[B,T,768]</text>
+<path d="M200 260 H250" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 260 V167 Q250 155 262 155 H350" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M250 260 V348 Q250 360 262 360 H350" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="350" y="110" width="560" height="90" rx="14" fill="#edf1f7" stroke="#c5d1e0" stroke-width="1.7"/>
+<text x="630.0" y="147" class="h" text-anchor="middle">原始线性层 W₀</text>
+<text x="630.0" y="182" class="small" text-anchor="middle">768 → 768 · 参数冻结</text>
+<rect x="350" y="315" width="240" height="90" rx="14" fill="#e4f5ec" stroke="#83ba9d" stroke-width="1.7"/>
+<text x="470.0" y="352" class="h" text-anchor="middle">A：降维</text>
+<text x="470.0" y="387" class="small" text-anchor="middle">768 → 8</text>
+<path d="M590 360 H650" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="650" y="315" width="260" height="90" rx="14" fill="#e4f5ec" stroke="#83ba9d" stroke-width="1.7"/>
+<text x="780.0" y="352" class="h" text-anchor="middle">B：升维</text>
+<text x="780.0" y="387" class="small" text-anchor="middle">8 → 768</text>
+<path d="M910 155 H1018 Q1030 155 1030 167 V235" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M910 360 H1018 Q1030 360 1030 348 V285" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="920" y="310" class="small" text-anchor="start">× α/r</text>
+<circle cx="1030" cy="260" r="25" fill="white" stroke="#a6b5c6" stroke-width="2"/>
+<text x="1030" y="270" class="h" text-anchor="middle">＋</text>
+<path d="M1055 260 H1150" fill="none" stroke="#6c7e91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1150" y="215" width="220" height="90" rx="14" fill="#edf1f7" stroke="#c5d1e0" stroke-width="1.7"/>
+<text x="1260.0" y="252" class="h" text-anchor="middle">输出 Y</text>
+<text x="1260.0" y="287" class="small" text-anchor="middle">[B,T,768]</text>
+<text x="630" y="268" class="small" text-anchor="middle">A、B 之间不加激活函数</text>
+<text x="700" y="470" class="t" text-anchor="middle">Y = XW₀ + (α/r)XAB     ｜     两路逐元素相加，输入输出维度不变</text>
+</svg>
