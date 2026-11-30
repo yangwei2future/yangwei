@@ -6,6 +6,9 @@ import Comments from "@/components/Comments";
 import { loadCatalogArticle, useArticleCatalog } from "@/lib/useArticleCatalog";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
+import "katex/dist/katex.min.css";
 import rehypeRaw from "rehype-raw";
 import rehypeHighlight from "rehype-highlight";
 import "highlight.js/styles/github.css";
@@ -163,7 +166,7 @@ export default function Article() {
 
       {/* Article Header */}
       <section className="article-hero">
-        <div className="container article-shell">
+        <div className="article-shell">
           <Link href="/articles" className="inline-flex items-center gap-2 text-sm text-primary hover:text-primary/80 transition-colors mb-6">
             <ArrowLeft size={16} />
             返回文章列表
@@ -225,9 +228,9 @@ export default function Article() {
 
       {/* Article Content */}
       <section className="article-body-section">
-        <div className="container article-shell">
+        <div className="article-shell">
           <article className="prose article-prose max-w-none">
-            <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw, rehypeHighlight]} components={markdownComponents as any}>
+            <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeRaw, rehypeKatex, rehypeHighlight]} components={markdownComponents as any}>
               {article.content}
             </ReactMarkdown>
           </article>

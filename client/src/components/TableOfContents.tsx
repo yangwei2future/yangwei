@@ -37,10 +37,12 @@ export function extractTextFromChildren(children: React.ReactNode): string {
 }
 
 export function parseToc(content: string): TocItem[] {
+  // Fenced Python comments are code, not section headings.
+  const withoutCode = content.replace(/^ {0,3}(`{3,}|~{3,})[^\n]*\n[\s\S]*?^ {0,3}\1[ \t]*$/gm, "");
   const headingRegex = /^(#{1,3})\s+(.+)$/gm;
   const items: TocItem[] = [];
   let match;
-  while ((match = headingRegex.exec(content)) !== null) {
+  while ((match = headingRegex.exec(withoutCode)) !== null) {
     const text = match[2].trim();
     items.push({ level: match[1].length, text, id: slugifyHeading(text) });
   }
