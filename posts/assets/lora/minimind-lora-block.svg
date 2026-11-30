@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1810" viewBox="0 0 1800 1810"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8Z" fill="#687b91"/></marker></defs><rect width="1800" height="1810" fill="#f5f7fb"/><style>text{font-family:'PingFang SC','Noto Sans CJK SC',Arial,sans-serif;fill:#203047}.title{font-size:38px;font-weight:700}.h{font-size:25px;font-weight:600}.t{font-size:21px}.small{font-size:18px;fill:#61748a}.mono{font-family:Menlo,'DejaVu Sans Mono',monospace;font-size:19px;fill:#405870}</style>
+<text x="60" y="65" class="title" text-anchor="start">LoRA 可以加在哪里？</text>
+<text x="60" y="105" class="t" text-anchor="start">MiniMind Transformer Block · 类 YOLO 模块图 · 绿色投影层均可按需添加 LoRA</text>
+<rect x="45" y="140" width="1130" height="1560" rx="15" fill="#fff" stroke="#dce4ef" stroke-width="1.6"/>
+<rect x="1210" y="140" width="545" height="1560" rx="15" fill="#fff" stroke="#dce4ef" stroke-width="1.6"/>
+<text x="90" y="185" class="h" text-anchor="start">01  Block 主干结构</text>
+<text x="90" y="219" class="small" text-anchor="start">示例：隐藏维 768 / 8 个 Q 头 / 4 个 KV 头 / 每头 96 维</text>
+<rect x="380" y="250" width="440" height="70" rx="15" fill="#eef2f8" stroke="#cbd6e4" stroke-width="1.6"/>
+<text x="600.0" y="282.0" class="h" text-anchor="middle">输入 Hidden States</text>
+<text x="600.0" y="311.0" class="mono" text-anchor="middle">[B,T,768]</text>
+<path d="M600 320 V350" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="400" y="350" width="400" height="60" rx="15" fill="#e9eefc" stroke="#afbee6" stroke-width="1.6"/>
+<text x="600.0" y="388.0" class="h" text-anchor="middle">RMSNorm ①</text>
+<path d="M600 334 H1078 Q1090 334 1090 346 V968 Q1090 980 1078 980 H624" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1065" y="435" class="small" text-anchor="end">残差 X</text>
+<rect x="85" y="445" width="945" height="360" rx="15" fill="#fbfcff" stroke="#dbe3ef" stroke-width="1.6"/>
+<text x="115" y="480" class="small" text-anchor="start">ATTENTION / GQA</text>
+<path d="M600 410 V500" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 500 H820" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 500 V530" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="140" y="530" width="240" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="260.0" y="564.5" class="h" text-anchor="middle">q_proj</text>
+<text x="260.0" y="593.5" class="mono" text-anchor="middle">768 → 768</text>
+<rect x="314" y="518" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="342" y="534" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<path d="M540 500 V530" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="420" y="530" width="240" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="540.0" y="564.5" class="h" text-anchor="middle">k_proj</text>
+<text x="540.0" y="593.5" class="mono" text-anchor="middle">768 → 384</text>
+<rect x="594" y="518" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="622" y="534" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<path d="M820 500 V530" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="700" y="530" width="240" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="820.0" y="564.5" class="h" text-anchor="middle">v_proj</text>
+<text x="820.0" y="593.5" class="mono" text-anchor="middle">768 → 384</text>
+<rect x="874" y="518" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="902" y="534" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<path d="M260 605 V643 H540" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540 605 V643" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820 605 V643 H540 V670" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="305" y="670" width="470" height="80" rx="15" fill="#fff1df" stroke="#e0ba85" stroke-width="1.6"/>
+<text x="540.0" y="707.0" class="h" text-anchor="middle">多头注意力计算</text>
+<text x="540.0" y="736.0" class="small" text-anchor="middle">QKᵀ / √d → Mask → Softmax → × V</text>
+<text x="125" y="784" class="small" text-anchor="start">Q / K：拆头后做 RMSNorm + RoPE；V：拆头</text>
+<path d="M540 750 V760 H980 V815 H600 V835" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="380" y="835" width="440" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="600.0" y="869.5" class="h" text-anchor="middle">o_proj</text>
+<text x="600.0" y="898.5" class="mono" text-anchor="middle">768 → 768</text>
+<rect x="754" y="823" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="782" y="839" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<text x="835" y="935" class="small" text-anchor="end">各头先 Concat，再做 o_proj</text>
+<path d="M600 910 V957" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="600" cy="980" r="23" fill="white" stroke="#9dacc0" stroke-width="2"/>
+<text x="600" y="988" class="h" text-anchor="middle">＋</text>
+<path d="M600 1003 V1040" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="400" y="1040" width="400" height="60" rx="15" fill="#e9eefc" stroke="#afbee6" stroke-width="1.6"/>
+<text x="600.0" y="1078.0" class="h" text-anchor="middle">RMSNorm ②</text>
+<path d="M600 1020 H1078 Q1090 1020 1090 1032 V1578 Q1090 1590 1078 1590 H624" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1065" y="1165" class="small" text-anchor="end">残差 Y</text>
+<rect x="140" y="1135" width="860" height="390" rx="15" fill="#fbfcff" stroke="#dbe3ef" stroke-width="1.6"/>
+<text x="170" y="1170" class="small" text-anchor="start">FFN / SwiGLU</text>
+<path d="M600 1100 V1190 H390 V1210" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M600 1190 H760 V1210" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="240" y="1210" width="300" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="390.0" y="1244.5" class="h" text-anchor="middle">gate_proj</text>
+<text x="390.0" y="1273.5" class="mono" text-anchor="middle">768 → 2432</text>
+<rect x="474" y="1198" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="502" y="1214" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<rect x="610" y="1210" width="300" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="760.0" y="1244.5" class="h" text-anchor="middle">up_proj</text>
+<text x="760.0" y="1273.5" class="mono" text-anchor="middle">768 → 2432</text>
+<rect x="844" y="1198" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="872" y="1214" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<path d="M390 1285 V1310" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="290" y="1310" width="200" height="50" rx="15" fill="#fff1df" stroke="#e0ba85" stroke-width="1.6"/>
+<text x="390.0" y="1343.0" class="h" text-anchor="middle">SiLU</text>
+<path d="M390 1360 V1395 H552" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M760 1285 V1395 H598" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="575" cy="1395" r="23" fill="white" stroke="#9dacc0" stroke-width="2"/>
+<text x="575" y="1403" class="h" text-anchor="middle">×</text>
+<text x="665" y="1430" class="small" text-anchor="middle">逐元素相乘</text>
+<path d="M575 1418 V1450" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="355" y="1450" width="440" height="75" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="575.0" y="1484.5" class="h" text-anchor="middle">down_proj</text>
+<text x="575.0" y="1513.5" class="mono" text-anchor="middle">2432 → 768</text>
+<rect x="729" y="1438" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="757" y="1454" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<path d="M575 1525 V1545 H600 V1567" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="600" cy="1590" r="23" fill="white" stroke="#9dacc0" stroke-width="2"/>
+<text x="600" y="1598" class="h" text-anchor="middle">＋</text>
+<path d="M600 1613 V1632" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="600" y="1665" class="mono" text-anchor="middle">输出 [B,T,768] → 下一个 Block</text>
+<text x="1250" y="185" class="h" text-anchor="start">02  任一绿色层的内部</text>
+<text x="1250" y="222" class="small" text-anchor="start">以 q_proj 为例，其他层同理</text>
+<rect x="1350" y="260" width="265" height="60" rx="15" fill="#eef2f8" stroke="#cbd6e4" stroke-width="1.6"/>
+<text x="1482.5" y="298.0" class="h" text-anchor="middle">输入 X</text>
+<path d="M1482 320 V350 H1330 V395" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1482 350 H1625 V395" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1245" y="395" width="170" height="230" rx="15" fill="#eef2f8" stroke="#cbd6e4" stroke-width="1.6"/>
+<text x="1330.0" y="518.0" class="h" text-anchor="middle">原权重 W₀</text>
+<text x="1330" y="563" class="small" text-anchor="middle">冻结</text>
+<rect x="1475" y="395" width="260" height="80" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="1605.0" y="432.0" class="h" text-anchor="middle">A：降维</text>
+<text x="1605.0" y="461.0" class="mono" text-anchor="middle">768 → r</text>
+<rect x="1669" y="383" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="1697" y="399" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<path d="M1605 475 V525" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1475" y="525" width="260" height="80" rx="15" fill="#e5f6ee" stroke="#7ebc9b" stroke-width="1.6"/>
+<text x="1605.0" y="562.0" class="h" text-anchor="middle">B：升维</text>
+<text x="1605.0" y="591.0" class="mono" text-anchor="middle">r → 768</text>
+<rect x="1669" y="513" width="55" height="23" rx="7" fill="#278259" stroke="#278259" stroke-width="1.6"/>
+<text x="1697" y="529" text-anchor="middle" style="font-size:13px;fill:white;font-family:Arial">LoRA</text>
+<text x="1605" y="650" class="mono" text-anchor="middle">× α/r</text>
+<path d="M1605 605 V616" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1605 665 V700 H1505" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1330 625 V700 H1459" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="1482" cy="700" r="23" fill="white" stroke="#9dacc0" stroke-width="2"/>
+<text x="1482" y="708" class="h" text-anchor="middle">＋</text>
+<path d="M1482 723 V765" fill="none" stroke="#687b91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1335" y="765" width="295" height="60" rx="15" fill="#eef2f8" stroke="#cbd6e4" stroke-width="1.6"/>
+<text x="1482.5" y="803.0" class="h" text-anchor="middle">输出 Y</text>
+<text x="1482" y="880" class="mono" text-anchor="middle">Y = XW₀ + (α/r)XAB</text>
+<rect x="1240" y="925" width="485" height="235" rx="15" fill="#f0f5fb" stroke="#dbe3ef" stroke-width="1.6"/>
+<text x="1260" y="968" class="h" text-anchor="start">标准 LoRA 的关键点</text>
+<text x="1260" y="1014" class="small" text-anchor="start">A、B 之间没有非线性激活</text>
+<text x="1260" y="1055" class="small" text-anchor="start">两个分支通过 Add 融合</text>
+<text x="1260" y="1096" class="small" text-anchor="start">训练后可把增量合并进 W₀</text>
+<text x="1260" y="1137" class="small" text-anchor="start">仅训练所选层的 A、B 参数</text>
+<text x="1250" y="1230" class="h" text-anchor="start">03  绿色表示“可选位置”</text>
+<text x="1250" y="1278" class="small" text-anchor="start">并不要求所有绿色层都添加 LoRA。</text>
+<text x="1250" y="1320" class="small" text-anchor="start">可以只选择 Q / V，也可以选择</text>
+<text x="1250" y="1355" class="small" text-anchor="start">其他 Attention 或 FFN 投影层。</text>
+<text x="1250" y="1410" class="small" text-anchor="start">可控制：哪些 Block、哪些投影层、</text>
+<text x="1250" y="1445" class="small" text-anchor="start">rank 大小及缩放系数。</text>
+<text x="1250" y="1510" class="small" text-anchor="start">主干中的 SiLU 属于 SwiGLU；</text>
+<text x="1250" y="1545" class="small" text-anchor="start">它不位于 LoRA 的 A、B 之间。</text>
+<text x="60" y="1745" class="small" text-anchor="start">图例：绿色 + LoRA 标记 = 可添加低秩增量的线性层    蓝色 = 归一化    橙色 = 运算    ＋ = 逐元素相加    × = 逐元素相乘</text>
+<text x="60" y="1780" class="small" text-anchor="start">B = batch 大小；T = token 序列长度。示意图省略 dropout、KV cache 等分支；矩阵公式采用输入右乘权重的记法。</text>
+</svg>

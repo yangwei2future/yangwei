@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://raw.githubusercontent.com/yangwei2future/yangwei/refs/heads/main/posts/lora-low-rank-adaptation.md",
+    "id": "posts-lora-low-rank-adaptation",
+    "title": "深入理解 LoRA：从网络结构到低秩微调原理",
+    "createdAt": "2026-11-30T00:00:00+08:00",
+    "updatedAt": "2026-11-30T00:00:00+08:00",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/yangwei2future/yangwei/refs/heads/main/posts/lance-multimodal-data-pipeline.md",
     "id": "posts-lance-multimodal-data-pipeline",
     "title": "从文件目录到数据表：基于 Lance 构建可探查、可复用的多模态数据流水线",
