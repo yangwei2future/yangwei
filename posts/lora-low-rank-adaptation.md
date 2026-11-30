@@ -207,22 +207,13 @@ LoRA 中的“低秩”，指的是权重增量矩阵的秩受到限制。
 
 
 
-<img src="assets/lora/math-028.svg" alt="A=
-\begin{bmatrix}
-1\\
-2\\
-3\\
-4
-\end{bmatrix}" width="76" height="101" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
+<img src="assets/lora/math-028.svg" alt="A= \begin{bmatrix} 1\\ 2\\ 3\\ 4 \end{bmatrix}" width="76" height="101" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
 
 
 
 
 
-<img src="assets/lora/math-029.svg" alt="B=
-\begin{bmatrix}
-1&amp;2&amp;3&amp;4
-\end{bmatrix}" width="148" height="20" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
+<img src="assets/lora/math-029.svg" alt="B= \begin{bmatrix} 1&amp;2&amp;3&amp;4 \end{bmatrix}" width="148" height="20" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
 
 
 
@@ -230,13 +221,7 @@ LoRA 中的“低秩”，指的是权重增量矩阵的秩受到限制。
 
 
 
-<img src="assets/lora/math-030.svg" alt="\Delta W=AB=
-\begin{bmatrix}
-1&amp;2&amp;3&amp;4\\
-2&amp;4&amp;6&amp;8\\
-3&amp;6&amp;9&amp;12\\
-4&amp;8&amp;12&amp;16
-\end{bmatrix}" width="258" height="101" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
+<img src="assets/lora/math-030.svg" alt="\Delta W=AB= \begin{bmatrix} 1&amp;2&amp;3&amp;4\\ 2&amp;4&amp;6&amp;8\\ 3&amp;6&amp;9&amp;12\\ 4&amp;8&amp;12&amp;16 \end{bmatrix}" width="258" height="101" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
 
 
 
@@ -252,9 +237,7 @@ LoRA 中的“低秩”，指的是权重增量矩阵的秩受到限制。
 
 
 
-<img src="assets/lora/math-031.svg" alt="\operatorname{rank}(AB)
-\leq
-\min(\operatorname{rank}(A),\operatorname{rank}(B))" width="299" height="20" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
+<img src="assets/lora/math-031.svg" alt="\operatorname{rank}(AB) \leq \min(\operatorname{rank}(A),\operatorname{rank}(B))" width="299" height="20" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
 
 
 
@@ -580,10 +563,7 @@ optimizer.step()
 
 
 
-<img src="assets/lora/math-054.svg" alt="\frac{\partial L}{\partial X}
-=
-\frac{\partial L}{\partial Y}
-(W_0+sAB)^T" width="210" height="41" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
+<img src="assets/lora/math-054.svg" alt="\frac{\partial L}{\partial X} = \frac{\partial L}{\partial Y} (W_0+sAB)^T" width="210" height="41" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
 
 
 
@@ -1031,9 +1011,7 @@ Q、V 只是常见的目标模块，其他 Attention 投影层、FFN 线性层�
 
 
 
-<img src="assets/lora/math-062.svg" alt="\boxed{
-Y=XW_0+\frac{\alpha}{r}XAB
-}" width="184" height="46" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
+<img src="assets/lora/math-062.svg" alt="\boxed{ Y=XW_0+\frac{\alpha}{r}XAB }" width="184" height="46" style="display:inline-block;vertical-align:middle;max-width:100%;height:auto" />
 
 
 
