@@ -55,7 +55,7 @@ $$
 $$
 \begin{aligned}
 (q'_i)^\top k'_j
-&=q^\top R(i\omega)^\top R(j\omega)k\
+&=q^\top R(i\omega)^\top R(j\omega)k\\
 &=q^\top R((j-i)\omega)k
 \end{aligned}
 $$
@@ -132,7 +132,7 @@ $$
 
 $$
 \begin{aligned}
-x'&=x\cos\theta-y\sin\theta\
+x'&=x\cos\theta-y\sin\theta\\
 y'&=x\sin\theta+y\cos\theta
 \end{aligned}
 $$
@@ -142,7 +142,7 @@ $$
 $$
 R(\theta)=
 \begin{bmatrix}
-\cos\theta&-\sin\theta\
+\cos\theta&-\sin\theta\\
 \sin\theta&\cos\theta
 \end{bmatrix}
 $$
@@ -153,7 +153,7 @@ $$
 
 $$
 \begin{aligned}
-x'_0&=1\cos1-0\sin1\approx0.540302\
+x'_0&=1\cos1-0\sin1\approx0.540302\\
 y'_0&=1\sin1+0\cos1\approx0.841471
 \end{aligned}
 $$
@@ -162,7 +162,7 @@ $$
 
 $$
 \begin{aligned}
-x'_1&=\cos0.01\approx0.999950\
+x'_1&=\cos0.01\approx0.999950\\
 y'_1&=\sin0.01\approx0.010000
 \end{aligned}
 $$
