@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300">
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9Z" fill="#6c7e91"/></marker></defs>
+<rect width="1400" height="300" rx="20" fill="#fbfaf7"/>
+<text x="700" y="52" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="29" fill="#24344a">从文字到模型特征</text>
+<rect x="25" y="102" width="300" height="132" rx="15" fill="#edf1f7" stroke="#becbd7" stroke-width="1.5"/>
+<text x="175" y="153" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="27" fill="#24344a">原始文本</text>
+<text x="175" y="196" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="21" fill="#536476">南京大学</text>
+<path d="M332 168 H365" stroke="#6c7e91" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+<rect x="375" y="102" width="300" height="132" rx="15" fill="#edf1f7" stroke="#becbd7" stroke-width="1.5"/>
+<text x="525" y="153" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="27" fill="#24344a">Tokenizer</text>
+<text x="525" y="196" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="21" fill="#536476">切分与 ID 映射</text>
+<path d="M682 168 H715" stroke="#6c7e91" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+<rect x="725" y="102" width="300" height="132" rx="15" fill="#edf1f7" stroke="#becbd7" stroke-width="1.5"/>
+<text x="875" y="153" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="27" fill="#24344a">整数 ID</text>
+<text x="875" y="196" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="21" fill="#536476">示意：[2, 3]</text>
+<path d="M1032 168 H1065" stroke="#6c7e91" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+<rect x="1075" y="102" width="300" height="132" rx="15" fill="#e4f5ec" stroke="#becbd7" stroke-width="1.5"/>
+<text x="1225" y="153" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="27" fill="#24344a">Embedding</text>
+<text x="1225" y="196" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="21" fill="#536476">查表得到特征向量</text>
+</svg>
