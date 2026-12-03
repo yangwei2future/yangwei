@@ -13,13 +13,14 @@ type ViewMode = "grid" | "list" | "timeline";
 function initialView(): ViewMode {
   try {
     const saved = localStorage.getItem("articles_view");
+    if (saved === "grid") return "grid";
     if (saved === "timeline") return "list"; // Previous releases saved the list under this value.
     if (saved === "list" || saved === "chronological") {
       return saved === "list" ? "list" : "timeline";
     }
-    return "grid";
+    return "timeline";
   }
-  catch { return "grid"; }
+  catch { return "timeline"; }
 }
 
 function formatDate(article: Article) {
