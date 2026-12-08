@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://raw.githubusercontent.com/yangwei2future/yangwei/f5c7a7f2f2e29d5dbc2463b91f5dfd7ae4f57ca8/posts/minimind-dpo-preference-loss.md",
+    "id": "posts-minimind-dpo-preference-loss",
+    "title": "DPO 为什么能学会偏好：从好坏答案到可反传的 Loss",
+    "createdAt": "2026-12-08T00:00:00+08:00",
+    "updatedAt": "2026-12-08T00:00:00+08:00",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/yangwei2future/yangwei/542baede7fbebcde1f7e5eacf0c3df8efbd8b2e2/posts/minimind-m4-pretraining.md",
     "id": "posts-minimind-m4-pretraining",
     "title": "在 M4 上从零训练 MiniMind：从 128 条试跑到完整 mini 预训练",
