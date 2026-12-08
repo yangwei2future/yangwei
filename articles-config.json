@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://raw.githubusercontent.com/yangwei2future/yangwei/542baede7fbebcde1f7e5eacf0c3df8efbd8b2e2/posts/minimind-m4-pretraining.md",
+    "id": "posts-minimind-m4-pretraining",
+    "title": "在 M4 上从零训练 MiniMind：从 128 条试跑到完整 mini 预训练",
+    "createdAt": "2026-12-08T00:00:00+08:00",
+    "updatedAt": "2026-12-08T00:00:00+08:00",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/yangwei2future/yangwei/4d69d1194df99a292e9113a699a09ba49fc84423/posts/minimind-autoregressive-decoding-kv-cache.md",
     "id": "posts-minimind-autoregressive-decoding-kv-cache",
     "title": "语言模型怎样逐字生成：自回归、采样与 KV Cache",
